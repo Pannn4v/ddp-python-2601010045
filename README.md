@@ -19,12 +19,17 @@
 9. latihan9_rekap_nilai.py: rekap nilai, validasi input while, min/max manual & kelulusan
 10. latihan10_tebak_angka.py: permainan tebak angka rahasia 1-50 (while & break)
 
-### Pertemuan 9: Fungsi (Function)
+### Pertemuan 9: Fungsi & List (Array)
 11. latihan11_konversi_suhu.py (latihan11_p9.py): fungsi konversi suhu Celsius ke Fahrenheit dan Kelvin
 12. latihan12_nilai_huruf.py (latihan12_p9.py): fungsi konversi nilai angka ke huruf dan validasi rentang
 13. latihan13_kalkulator.py (latihan13_p9.py): fungsi kalkulator modular (tambah, kurang, kali, bagi)
+14. latihan14_statistik_nilai.py (latihan14_p9.py): statistik nilai mahasiswa dengan list (rata-rata, min, max)
+15. latihan15_daftar_belanja.py (latihan15_p9.py): manajemen daftar belanja interaktif dengan list
+16. latihan16_function_list.py (latihan16_p9.py): fungsi pencarian linear dan pembalikan elemen list
 
 ## Cara menjalankan
+python latihan1_biodata.py
+python latihan5_ganjil_genap.py
+python latihan8_deret_kelipatan.py
 python latihan11_konversi_suhu.py
-python latihan12_nilai_huruf.py
-python latihan13_kalkulator.py
+python latihan14_statistik_nilai.py
